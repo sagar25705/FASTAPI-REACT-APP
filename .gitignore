@@ -1,0 +1,16 @@
+# -------- Python (FastAPI) --------
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# -------- Environment Variables --------
+.env
+
+# -------- React --------
+node_modules/
+build/
+
+# -------- Editor / OS --------
+.vscode/
+.DS_Store
